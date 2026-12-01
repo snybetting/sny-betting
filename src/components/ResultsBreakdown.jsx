@@ -241,7 +241,7 @@ function AllTimeCard({ data }) {
       </div>
 
       {/* All Time Graph - always visible */}
-      <EmbeddedGraph data={CUMULATIVE_PROFIT_DATA} maxY={450} interval={75} gradientId="allTimeGradient" />
+      <EmbeddedGraph data={CUMULATIVE_PROFIT_DATA} maxY={525} interval={75} gradientId="allTimeGradient" />
     </div>
   )
 }

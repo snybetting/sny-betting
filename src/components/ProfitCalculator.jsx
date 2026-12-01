@@ -11,8 +11,8 @@ const ALL_TIME_DATA = {
 }
 
 // Monthly data hardcoded from spreadsheet (oldest to newest)
-// 24/25 Season: 1,967 bets, 233.73 profit, 1,836.75 staked, 12.73% ROI
-// 25/26 Season (Aug-Jul): 1,720 bets, 179.29 profit, 2,228.48 staked, 8.19% ROI
+// 24/25 Season: 1,950 bets, 245.39 profit, 1,830.50 staked, 13.41% ROI
+// 25/26 Season (Aug-Jul): 1,720 bets, 182.59 profit, 2,228.48 staked, 8.19% ROI
 // 26/27 Season (Aug-Nov): 399 bets, 60.30 profit, 539.35 staked, 11.18% ROI
 const MONTHLY_DATA = [
   // 24/25 Season
