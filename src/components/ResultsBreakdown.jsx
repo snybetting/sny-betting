@@ -31,6 +31,7 @@ const CUMULATIVE_PROFIT_DATA = [
   { month: 'Aug 26', profit: 445.37 },
   { month: 'Sep 26', profit: 445.42 },
   { month: 'Oct 26', profit: 460.02 },
+  { month: 'Nov 26', profit: 488.28 },
 ]
 
 // Google Sheets CSV URL (same as calculator)
@@ -39,6 +40,7 @@ const SHEETS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRvpM86U
 // Monthly data (most recent first) - August 2024 to January 2026
 const FALLBACK_MONTHLY = [
   // 26/27 Season
+  { month: 'November 2026', profit: 24.96, bets: 172, roi: 11.74 },
   { month: 'October 2026', profit: 14.60, bets: 120, roi: 8.50 },
   { month: 'September 2026', profit: 0.05, bets: 76, roi: 0.04 },
   { month: 'August 2026', profit: 20.69, bets: 31, roi: 48.12 },
@@ -73,15 +75,15 @@ const FALLBACK_MONTHLY = [
 // Season data (including January 2026)
 const FALLBACK_SEASONS = {
   '2026/2027': {
-    totalBets: 227,
-    profit: 35.34,
-    roi: 10.82,
+    totalBets: 399,
+    profit: 60.30,
+    roi: 11.18,
     status: 'current',
   },
   '2025/2026': {
     totalBets: 1720,
-    profit: 179.29,
-    roi: 8.05,
+    profit: 182.59,
+    roi: 8.19,
     status: 'completed',
   },
   '2024/2025': {
@@ -94,9 +96,9 @@ const FALLBACK_SEASONS = {
 
 // All-time data (including January 2026)
 const FALLBACK_ALLTIME = {
-  totalBets: 3897,
-  profit: 460.02,
-  roi: 10.49,
+  totalBets: 4069,
+  profit: 488.28,
+  roi: 10.62,
 }
 
 // Cache for fetched data
