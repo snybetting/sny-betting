@@ -12,26 +12,26 @@ const ALL_TIME_DATA = {
 
 // Monthly data hardcoded from spreadsheet (oldest to newest)
 // 24/25 Season: 1,950 bets, 245.39 profit, 1,830.50 staked, 13.41% ROI
-// 25/26 Season (Aug-Jul): 1,720 bets, 182.59 profit, 2,228.48 staked, 8.19% ROI
+// 25/26 Season: 1,720 bets, 182.59 profit, 2,228.48 staked, 8.19% ROI
 // 26/27 Season (Aug-Nov): 399 bets, 60.30 profit, 539.35 staked, 11.18% ROI
 const MONTHLY_DATA = [
   // 24/25 Season
   { month: 'August 2024', bets: 426, profit: 48.43, staked: 347.95 },
   { month: 'September 2024', bets: 238, profit: 41.94, staked: 213.85 },
-  { month: 'October 2024', bets: 243, profit: 8.50, staked: 226.20 },
-  { month: 'November 2024', bets: 124, profit: 13.86, staked: 123.05 },
-  { month: 'December 2024', bets: 59, profit: 2.39, staked: 58.75 },
-  { month: 'January 2025', bets: 146, profit: -0.91, staked: 136.00 },
-  { month: 'February 2025', bets: 94, profit: 10.26, staked: 98.85 },
-  { month: 'March 2025', bets: 84, profit: 13.68, staked: 86.50 },
-  { month: 'April 2025', bets: 118, profit: 8.04, staked: 124.00 },
-  { month: 'May 2025', bets: 150, profit: 18.13, staked: 148.20 },
-  { month: 'June 2025', bets: 160, profit: 66.65, staked: 149.30 },
+  { month: 'October 2024', bets: 235, profit: 8.50, staked: 219.95 },
+  { month: 'November 2024', bets: 123, profit: 13.86, staked: 123.05 },
+  { month: 'December 2024', bets: 58, profit: 2.39, staked: 58.75 },
+  { month: 'January 2025', bets: 145, profit: -0.91, staked: 136.00 },
+  { month: 'February 2025', bets: 93, profit: 10.26, staked: 98.85 },
+  { month: 'March 2025', bets: 83, profit: 13.68, staked: 86.50 },
+  { month: 'April 2025', bets: 117, profit: 8.04, staked: 124.00 },
+  { month: 'May 2025', bets: 149, profit: 18.13, staked: 148.20 },
+  { month: 'June 2025', bets: 159, profit: 66.65, staked: 149.30 },
   { month: 'July 2025', bets: 124, profit: 14.42, staked: 124.10 },
   // 25/26 Season
-  { month: 'August 2025', bets: 242, profit: 29.35, staked: 251.70 },
-  { month: 'September 2025', bets: 205, profit: 9.16, staked: 214.45 },
-  { month: 'October 2025', bets: 156, profit: -0.27, staked: 168.45 },
+  { month: 'August 2025', bets: 241, profit: 29.35, staked: 251.70 },
+  { month: 'September 2025', bets: 204, profit: 9.16, staked: 214.45 },
+  { month: 'October 2025', bets: 155, profit: -0.27, staked: 168.45 },
   { month: 'November 2025', bets: 227, profit: 32.90, staked: 260.45 },
   { month: 'December 2025', bets: 172, profit: 45.16, staked: 218.20 },
   { month: 'January 2026', bets: 197, profit: -13.52, staked: 216.80 },
